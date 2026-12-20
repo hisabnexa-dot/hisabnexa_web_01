@@ -1,0 +1,6 @@
+{
+  "name": "HisabNexa Web — Stock & Sales Management",
+  "description": "Electronics inventory, daily sales tracking, POS billing, cash memo invoices, and salesman management connected to Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
